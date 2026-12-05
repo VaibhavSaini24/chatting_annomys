@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: whisper-chat
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
